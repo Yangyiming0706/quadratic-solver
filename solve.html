@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Quadratic Equation Solver</title>
+</head>
+<body>
+    <script>
+        // 1. 三次prompt获取a、b、c
+        let aInput = prompt("请输入二次项系数a（要求a>0）：");
+        let bInput = prompt("请输入一次项系数b：");
+        let cInput = prompt("请输入常数项c：");
+
+        // 2. parseFloat转成数字
+        let a = parseFloat(aInput);
+        let b = parseFloat(bInput);
+        let c = parseFloat(cInput);
+
+        // 3. 计算delta（题目假设delta≥0，a>0）
+        let delta = b * b - 4 * a * c;
+
+        // 4. 计算两个根
+        let x1 = (-b + Math.sqrt(delta)) / (2 * a);
+        let x2 = (-b - Math.sqrt(delta)) / (2 * a);
+
+        // 5. alert弹窗展示结果
+        alert("方程的根：x1 = " + x1 + "，x2 = " + x2);
+
+        // 6. console.log控制台输出结果
+        console.log("方程的根：x1 =", x1, "，x2 =", x2);
+    </script>
+</body>
+</html>
